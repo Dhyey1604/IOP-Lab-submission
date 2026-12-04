@@ -1,18 +1,19 @@
 #include <stdio.h>
 int main(){
-    int a;
-    printf("enter amount of sale");
-    scanf("%d",&a);
+    int i=0,j;
 
-    if (a<=500){
-        printf("commission is %f",a*5.0/100);
+    while(i<=5){
+        j=1;
+        while(j<=i){
+            printf("%d",j);
+            j=j+1;
+        }
+        while(j>=1){
+            printf("%d",j);
+            j=j-1;
+        }
+        i=i+1;
+        printf("\n");
     }
-    else if (a>=500 && a<=2000){
-        printf("commission is %f",(a-500)*0.1+35);
-    }
-    else if (a>=2000 && a<=5000){
-        printf("commission is %f",(a-2000)*0.12 + 185);
-    }
-    else {printf("commission is %d",a*0.125);}
     return 0;
 }

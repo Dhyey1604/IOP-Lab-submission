@@ -1,14 +1,19 @@
 #include <stdio.h>
 int main(){
-    int a,b=1;
-    printf("enter number : ");
-    scanf("%d",&a);
-
-    while(b<=a){
-        if(a%b==0){
-            printf("%d\n",b);
+    int i=1;
+    while (i<=5){
+        int j=1;
+        while(j<=5){
+            if (i==j){
+                printf("%d",1);
+            }
+            else{
+                printf("%d",0);
+            }
+            j=j+1;
         }
-        b++;
+        i=i+1;
+        printf("\n");
     }
     return 0;
 }

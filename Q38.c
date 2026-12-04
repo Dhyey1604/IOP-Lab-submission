@@ -1,14 +1,19 @@
 #include <stdio.h>
-#include <math.h>
 int main(){
-    int N,x,i=1;
-    printf("write number till u want to print series (N) : ");
-    scanf("%d",&N);
-
-    while(i*i<=N){
-        x=pow(i,2);
-        printf("%d\n",x);
-        i=i+1;      
+    int a=5,i=1,j,k;
+    while (i<=5){
+        j=1;
+        k=1;
+        while(j<=a-i){
+            printf(" ");
+            j=j+1;
+        }
+        while(k<=2*i-1){
+            printf("*");
+            k=k+1;
+        }
+        printf("\n");
+        i=i+1;
     }
     return 0;
 }

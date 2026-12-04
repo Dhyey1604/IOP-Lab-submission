@@ -1,21 +1,11 @@
 #include <stdio.h>
 int main(){
-    float a,b;
-    printf("enter sales amount : ");
-    scanf("%f",&a);
-
-    if (a<=500){
-        b=a*0.05;
+    int a[10],sum=0;
+    for(int i=0;i<10;i++){
+        printf("enter element a[%d] : ",i);
+        scanf("%d",&a[i]);
+        sum = sum + a[i];
     }
-    else if(a<=2000){
-        b=(a-500)*0.1 + 35;
-    }
-    else if(a<=5000){
-        b=(a-2000)*0.12+185;
-    }
-    else if(a>5000){
-        b=a*0.125;
-    }
-    printf("commition us %f",b);
+    printf("sum of all elements of array : %d",sum);
     return 0;
 }

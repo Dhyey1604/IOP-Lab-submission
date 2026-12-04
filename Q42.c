@@ -1,18 +1,34 @@
 #include <stdio.h>
 int main(){
-    int a;
-    printf("enter amount of sale");
-    scanf("%d",&a);
-    
-    if(a>0 && a<200){
-        printf("rate of charge %f",a*0.5);
+    int a=4,i=1,j,k;
+    while (i<=4){
+        j=1;
+        k=1;
+        while(j<=a-i){
+            printf(" ");
+            j=j+1;
+        }
+        while(k<=2*i-1){
+            printf("*");
+            k=k+1;
+        }
+        printf("\n");
+        i=i+1;
     }
-    else if (a>210 && a<400){
-        printf("rate of charge %f",(a-200)*0.65 + 100);
+    i=1;
+    while(i<=3){
+        j=1;
+        k=1;
+        while(j<=i){
+            printf(" ");
+            j=j+1;
+        }
+        while(k<=7-2*i){
+            printf("*");
+            k=k+1;
+        }
+        printf("\n");
+        i=i+1;
     }
-    else if (a>401 && a<600){
-        printf("rate of charge %f",(a-400)*0.80 + 230);
-    }
-    else {printf("rate of charge %f",(a-600)*125.0 + 425);}
     return 0;
 }

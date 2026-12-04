@@ -1,12 +1,15 @@
 #include <stdio.h>
 int main(){
-    int i=1,n;
-    printf("enter value of n");
-    scanf("%d",&n);
-    
-    while(i<=n){
-        printf("%d\n",i);
-        i=i+2;
+    int i=1,j;
+
+    while(i<=5){
+        j=1;
+        while(j<=i){
+            printf("%c",'A'+j-1);
+            j=j+1;
+        }
+        i=i+1;
+        printf("\n");
     }
     return 0;
 }

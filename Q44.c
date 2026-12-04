@@ -1,22 +1,16 @@
 #include <stdio.h>
 int main(){
-    float a,b;
-
-    printf("enter units consumed : ");
-    scanf("%f",&a);
-
-    if (a>0 && a<=200){
-        b=a*0.5;
+    int a[10],x=0,y=0;
+    for(int i=0;i<10;i++){
+        printf("enter element a[%d] : ",i);
+        scanf("%d",&a[i]);
+        if(a[i]%2==0){
+            x++;
+        }
+        else{
+            y++;
+        }
     }
-    else if (a>200 && a<=400){
-        b=100 + (a-200)*0.65;
-    }
-    else if (a>400 && a<=600){
-        b=230 + 0.80*(a-400);
-    }
-    else{
-        b=425.0 + (a-600.0)*1.25;
-    }
-    printf("electric charge is %2f",&b);
+    printf("total no. of odd numbers & even numbers are %d & %d respectively.",x,y);
     return 0;
 }
