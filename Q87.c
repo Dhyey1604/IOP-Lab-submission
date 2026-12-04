@@ -1,0 +1,28 @@
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+    int n, i, j;
+    char a[100][50], t[50];
+
+    scanf("%d", &n);
+    for (i = 0; i < n; i++) {
+        scanf(" %[^\n]", a[i]);
+    }
+
+    for (i = 0; i < n; i++) {
+        for (j = i + 1; j < n; j++) {
+            if (strcmp(a[i], a[j]) > 0) {
+                strcpy(t, a[i]);
+                strcpy(a[i], a[j]);
+                strcpy(a[j], t);
+            }
+        }
+    }
+
+    for (i = 0; i < n; i++) {
+        printf("%s\n", a[i]);
+    }
+
+    return 0;
+}
